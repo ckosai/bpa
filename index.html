@@ -3,17 +3,49 @@
 <head>
   <link rel="manifest" href="/manifest.json">
   <meta name="theme-color" content="#080c16">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>New Bet</title>
+
+  <style>
+    body {
+      background:#080c16;
+      color:white;
+      height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      font-family:Arial,sans-serif;
+    }
+
+    button {
+      padding:14px 30px;
+      border:0;
+      border-radius:12px;
+      font-size:16px;
+      font-weight:bold;
+      background:#4c86f8;
+      color:white;
+    }
+  </style>
 </head>
 
 <body>
-<script>
-  window.location.replace(
-    "https://script.google.com/macros/s/AKfycbxlvuiAIr9A7OjjR1WVEACXhoCWoUYMg--qvLUJ8l4TOod_SzslY3yQ4083b_Gz8OxD/exec"
-  );
 
-  if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("/service-worker.js");
-  }
+<button onclick="openApp()">
+  Open New Bet
+</button>
+
+<script>
+const APP_URL = "https://script.google.com/macros/s/AKfycbxlvuiAIr9A7OjjR1WVEACXhoCWoUYMg--qvLUJ8l4TOod_SzslY3yQ4083b_Gz8OxD/exec";
+
+function openApp() {
+  window.location.replace(APP_URL);
+}
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/service-worker.js");
+}
 </script>
+
 </body>
 </html>
