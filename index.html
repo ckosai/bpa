@@ -1,22 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="manifest" href="/manifest.json">
-  <title>New Bet</title>
+  <meta name="theme-color" content="#080c16">
 </head>
 
 <body>
-  <button onclick="openApp()">Open New Bet</button>
+<script>
+  window.location.replace(
+    "https://script.google.com/macros/s/AKfycbxlvuiAIr9A7OjjR1WVEACXhoCWoUYMg--qvLUJ8l4TOod_SzslY3yQ4083b_Gz8OxD/exec"
+  );
 
-  <script>
-    function openApp() {
-      window.location.href = "YOUR_APPS_SCRIPT_WEBAPP_URL";
-    }
-
-    if ("serviceWorker" in navigator) {
-      navigator.serviceWorker.register("/service-worker.js");
-    }
-  </script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("/service-worker.js");
+  }
+</script>
 </body>
 </html>
